@@ -1,0 +1,51 @@
+hello_world:
+  section-type: application
+  contents:
+    meta_path: examples/demo_apps/hello_world
+    project-root-path: boards/${board}/demo_apps/hello_world/${multicore_foldername}
+    document:
+      name: hello_world${core_id_suffix_name}
+      category: demo_apps
+      brief: The HelloWorld demo prints the "Hello World" string to the terminal using
+        the SDK UART drivers and repeat what user input. The purpose of this demo
+        is to show how to use the UART, and to provide a simple project for debugging
+        and further development.
+      example_readme:
+      - examples/demo_apps/hello_world/readme.md
+      - ${board_root}/${board}/demo_apps/hello_world/example_board_readme.md
+      - ${board_root}/${board}/examples_shared_readme.md
+  boards:
+    evkbmimxrt1170@cm4:
+    - +armgcc@flexspi_nor_sdram_debug
+    - +armgcc@flexspi_nor_sdram_release
+    - +armgcc@sdram_txt_debug
+    - +armgcc@sdram_txt_release
+    - +iar@flexspi_nor_sdram_debug
+    - +iar@flexspi_nor_sdram_release
+    - +iar@ram_0x1400_debug
+    - +iar@ram_0x1400_release
+    - +iar@sdram_txt_debug
+    - +iar@sdram_txt_release
+    - +mdk@flexspi_nor_sdram_debug
+    - +mdk@flexspi_nor_sdram_release
+    - +mdk@ram_0x1400_debug
+    - +mdk@ram_0x1400_release
+    - +mdk@sdram_txt_debug
+    - +mdk@sdram_txt_release
+    evkbmimxrt1170@cm7:
+    - +armgcc@flexspi_nor_sdram_debug
+    - +armgcc@flexspi_nor_sdram_release
+    - +armgcc@sdram_txt_debug
+    - +armgcc@sdram_txt_release
+    - +iar@flexspi_nor_sdram_debug
+    - +iar@flexspi_nor_sdram_release
+    - +iar@ram_0x1400_debug
+    - +iar@ram_0x1400_release
+    - +iar@sdram_txt_debug
+    - +iar@sdram_txt_release
+    - +mdk@flexspi_nor_sdram_debug
+    - +mdk@flexspi_nor_sdram_release
+    - +mdk@ram_0x1400_debug
+    - +mdk@ram_0x1400_release
+    - +mdk@sdram_txt_debug
+    - +mdk@sdram_txt_release

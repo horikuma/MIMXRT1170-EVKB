@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"name": "evkbmimxrt1170_hello_world_cm7",
+			"path": "RemoteArchive/mimxrt1170_evkb/mcuxsdk/examples/demo_apps/hello_world"
+		}
+	],
+	"settings": {}
+}

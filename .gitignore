@@ -1,0 +1,11 @@
+/RemoteArchive/*
+!/RemoteArchive/mimxrt1170_evkb/
+/RemoteArchive/mimxrt1170_evkb/*
+!/RemoteArchive/mimxrt1170_evkb/mcuxsdk/
+/RemoteArchive/mimxrt1170_evkb/mcuxsdk/*
+!/RemoteArchive/mimxrt1170_evkb/mcuxsdk/examples/
+/RemoteArchive/mimxrt1170_evkb/mcuxsdk/examples/*
+!/RemoteArchive/mimxrt1170_evkb/mcuxsdk/examples/demo_apps/
+/RemoteArchive/mimxrt1170_evkb/mcuxsdk/examples/demo_apps/*
+!/RemoteArchive/mimxrt1170_evkb/mcuxsdk/examples/demo_apps/hello_world/
+/RemoteArchive/mimxrt1170_evkb/mcuxsdk/examples/demo_apps/hello_world/debug/

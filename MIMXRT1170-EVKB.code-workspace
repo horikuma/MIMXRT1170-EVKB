@@ -6,6 +6,10 @@
 		{
 			"name": "evkbmimxrt1170_hello_world_cm7",
 			"path": "RemoteArchive/mimxrt1170_evkb/mcuxsdk/examples/demo_apps/hello_world"
+		},
+		{
+			"name": "evkbmimxrt1170_freertos_hello_cm7",
+			"path": "RemoteArchive/mimxrt1170_evkb/mcuxsdk/examples/freertos_examples/freertos_hello"
 		}
 	],
 	"settings": {}

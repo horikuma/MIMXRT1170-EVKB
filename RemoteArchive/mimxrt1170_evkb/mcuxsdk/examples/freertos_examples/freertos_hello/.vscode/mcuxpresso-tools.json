@@ -1,0 +1,16 @@
+{
+  "version": "25.3",
+  "toolchainPath": "${userHome}/.mcuxpressotools/arm-gnu-toolchain-14.2.rel1-darwin-arm64-arm-none-eabi",
+  "linkedProjects": [],
+  "trustZoneType": "none",
+  "multicoreType": "none",
+  "projectType": "sdk-v2-repository",
+  "projectName": "evkbmimxrt1170_freertos_hello_cm7",
+  "sdk": {
+    "version": "26.9.0",
+    "path": "${userHome}/dev/MIMXRT1170-EVKB/RemoteArchive/mimxrt1170_evkb",
+    "boardId": "evkbmimxrt1170",
+    "deviceId": "MIMXRT1176xxxxx",
+    "coreId": "cm7"
+  }
+}

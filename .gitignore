@@ -14,3 +14,10 @@
 !/RemoteArchive/mimxrt1170_evkb/mcuxsdk/examples/freertos_examples/freertos_hello/
 /RemoteArchive/mimxrt1170_evkb/mcuxsdk/examples/freertos_examples/freertos_hello/debug/
 /RemoteArchive/mimxrt1170_evkb/mcuxsdk/examples/freertos_examples/freertos_hello/svd/
+!/RemoteArchive/mimxrt1170_evkb/mcuxsdk/examples/lvgl_examples/
+/RemoteArchive/mimxrt1170_evkb/mcuxsdk/examples/lvgl_examples/*
+!/RemoteArchive/mimxrt1170_evkb/mcuxsdk/examples/lvgl_examples/lvgl_guider/
+!/RemoteArchive/mimxrt1170_evkb/mcuxsdk/examples/lvgl_examples/lvgl_guider/**
+/RemoteArchive/mimxrt1170_evkb/mcuxsdk/examples/lvgl_examples/lvgl_guider/flexspi_nor_sdram_debug/
+/RemoteArchive/mimxrt1170_evkb/mcuxsdk/examples/lvgl_examples/lvgl_guider/flexspi_nor_sdram_release/
+/RemoteArchive/mimxrt1170_evkb/mcuxsdk/examples/lvgl_examples/lvgl_guider/svd/

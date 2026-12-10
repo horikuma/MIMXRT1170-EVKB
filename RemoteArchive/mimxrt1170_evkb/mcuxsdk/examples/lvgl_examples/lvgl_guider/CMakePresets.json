@@ -1,0 +1,46 @@
+{
+  "version": 7,
+  "cmakeMinimumRequired": {
+    "major": 3
+  },
+  "configurePresets": [
+    {
+      "name": "flexspi_nor_sdram_debug",
+      "displayName": "EVKB CM7 GUI Guider (SDRAM Debug)",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/flexspi_nor_sdram_debug",
+      "toolchainFile": "$env{SdkRootDirPath}/mcuxsdk/cmake/toolchain/armgcc.cmake",
+      "cacheVariables": {
+        "APP_DIR": "${sourceDir}",
+        "CMAKE_BUILD_TYPE": "flexspi_nor_sdram_debug",
+        "SdkRootDirPath": "$env{SdkRootDirPath}/mcuxsdk",
+        "CONFIG_TOOLCHAIN": "armgcc",
+        "CMAKE_RUNTIME_OUTPUT_DIRECTORY": "${sourceDir}/flexspi_nor_sdram_debug",
+        "CMAKE_LIBRARY_OUTPUT_DIRECTORY": "${sourceDir}/flexspi_nor_sdram_debug",
+        "CMAKE_ARCHIVE_OUTPUT_DIRECTORY": "${sourceDir}/flexspi_nor_sdram_debug",
+        "WEST": "TRUE",
+        "board": "evkbmimxrt1170",
+        "core_id": "cm7",
+        "Python3_EXECUTABLE": "/Users/ak/.mcuxpressotools/.mcux-venv-3.12/bin/python3"
+      },
+      "environment": {
+        "ARMGCC_DIR": "/Users/ak/.mcuxpressotools/arm-gnu-toolchain-14.2.rel1-darwin-arm64-arm-none-eabi",
+        "SdkRootDirPath": "/Users/ak/dev/MIMXRT1170-EVKB/RemoteArchive/mimxrt1170_evkb",
+        "MCUX_VENV_PATH": "/Users/ak/.mcuxpressotools/.mcux-venv-3.12/bin",
+        "PATH": "$env{MCUX_VENV_PATH}${pathListSep}$penv{PATH}",
+        "POSTPROCESS_UTILITY": "/Users/ak/.mcuxpressotools/mcux-fixelf-14.2.3/mcux-fixelf",
+        "CMAKE_EXPORT_COMPILE_COMMANDS": "ON"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "flexspi_nor_sdram_debug",
+      "displayName": "EVKB CM7 GUI Guider (SDRAM Debug)",
+      "configurePreset": "flexspi_nor_sdram_debug"
+    }
+  ],
+  "include": [
+    "mcux_include.json"
+  ]
+}

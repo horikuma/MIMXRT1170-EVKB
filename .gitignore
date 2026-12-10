@@ -21,3 +21,13 @@
 /RemoteArchive/mimxrt1170_evkb/mcuxsdk/examples/lvgl_examples/lvgl_guider/flexspi_nor_sdram_debug/
 /RemoteArchive/mimxrt1170_evkb/mcuxsdk/examples/lvgl_examples/lvgl_guider/flexspi_nor_sdram_release/
 /RemoteArchive/mimxrt1170_evkb/mcuxsdk/examples/lvgl_examples/lvgl_guider/svd/
+!/RemoteArchive/mimxrt1170_evkb/mcuxsdk/examples/lwip_examples/
+/RemoteArchive/mimxrt1170_evkb/mcuxsdk/examples/lwip_examples/*
+!/RemoteArchive/mimxrt1170_evkb/mcuxsdk/examples/lwip_examples/lwip_httpsrv_enet_qos/
+/RemoteArchive/mimxrt1170_evkb/mcuxsdk/examples/lwip_examples/lwip_httpsrv_enet_qos/bm/
+/RemoteArchive/mimxrt1170_evkb/mcuxsdk/examples/lwip_examples/lwip_httpsrv_enet_qos/index.rst
+!/RemoteArchive/mimxrt1170_evkb/mcuxsdk/examples/lwip_examples/lwip_httpsrv_enet_qos/freertos/
+!/RemoteArchive/mimxrt1170_evkb/mcuxsdk/examples/lwip_examples/lwip_httpsrv_enet_qos/freertos/**
+/RemoteArchive/mimxrt1170_evkb/mcuxsdk/examples/lwip_examples/lwip_httpsrv_enet_qos/freertos/flexspi_nor_sdram_debug/
+/RemoteArchive/mimxrt1170_evkb/mcuxsdk/examples/lwip_examples/lwip_httpsrv_enet_qos/freertos/flexspi_nor_sdram_release/
+/RemoteArchive/mimxrt1170_evkb/mcuxsdk/examples/lwip_examples/lwip_httpsrv_enet_qos/freertos/svd/

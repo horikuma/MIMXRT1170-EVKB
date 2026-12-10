@@ -1,0 +1,31 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "type": "shell",
+      "label": "CMake: build HTTPS server (CM7)",
+      "command": "${env:HOME}/.mcuxpressotools/cmake-3.30.0-macos10.10-universal/CMake.app/Contents/bin/cmake",
+      "args": ["--build", "--preset", "flexspi_nor_sdram_debug"],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": [
+        "$gcc"
+      ],
+      "options": {"cwd": "${workspaceFolder}"},
+      "detail": "Build the EVKB CM7 FreeRTOS Ethernet HTTPS server image"
+    },
+    {
+      "type": "shell",
+      "label": "CMake: configure HTTPS server (CM7)",
+      "command": "${env:HOME}/.mcuxpressotools/cmake-3.30.0-macos10.10-universal/CMake.app/Contents/bin/cmake",
+      "args": ["--preset", "flexspi_nor_sdram_debug"],
+      "options": {"cwd": "${workspaceFolder}"},
+      "problemMatcher": [
+        "$gcc"
+      ],
+      "detail": "Configure the EVKB CM7 FreeRTOS Ethernet HTTPS server preset"
+    }
+  ]
+}

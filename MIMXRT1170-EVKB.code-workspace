@@ -14,6 +14,10 @@
 		{
 			"name": "evkbmimxrt1170_lvgl_guider_cm7",
 			"path": "RemoteArchive/mimxrt1170_evkb/mcuxsdk/examples/lvgl_examples/lvgl_guider"
+		},
+		{
+			"name": "evkbmimxrt1170_lwip_httpsrv_enet_qos_freertos_cm7",
+			"path": "RemoteArchive/mimxrt1170_evkb/mcuxsdk/examples/lwip_examples/lwip_httpsrv_enet_qos/freertos"
 		}
 	],
 	"settings": {
